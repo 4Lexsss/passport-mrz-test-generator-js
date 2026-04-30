@@ -1,0 +1,26 @@
+{
+  "name": "passport-mrz-test-generator-js",
+  "version": "0.1.0",
+  "description": "Generate valid TD1 and TD3 machine readable zones with correct ICAO check digits, for testing ID verification flows.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "mrz-gen": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mrz",
+    "test-data",
+    "passport",
+    "id-verification",
+    "icao-9303",
+    "kyc",
+    "qa"
+  ],
+  "license": "MIT"
+}
